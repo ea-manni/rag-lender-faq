@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+fastembed
+openai
+python-dotenv
+httpx
