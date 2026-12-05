@@ -1,3 +1,47 @@
-/.env
-/.env.example
-/.venv
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Local vector store (rebuilt by ingest.py)
+qdrant_data/
+
+# Embedding / Hugging Face caches (if downloaded into the repo)
+.cache/
+*.onnx
+*.onnx_data
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Understand Anything local scratch (if you run that plugin here)
+.ua/intermediate/
+.ua/diff-overlay.json
+.understand-anything/intermediate/
+.understand-anything/diff-overlay.json

@@ -1,0 +1,10 @@
+[
+    {"question": "How much can I get with a Salary Advance?", "expected_doc": "loan-products"},
+    {"question": "What is the longest tenor for an SME Loan?", "expected_doc": "loan-products"},
+    {"question": "What is the minimum monthly income to qualify for a personal loan?", "expected_doc": "eligibility"},
+    {"question": "Can I get a loan if I am in default with another lender?", "expected_doc": "eligibility"},
+    {"question": "Is there a penalty for paying my loan early?", "expected_doc": "repayment"},
+    {"question": "What happens if my direct debit fails?", "expected_doc": "repayment"},
+    {"question": "What is the monthly interest rate on a personal loan?", "expected_doc": "fees"},
+    {"question": "How much is the late repayment charge?", "expected_doc": "fees"}
+  ]
